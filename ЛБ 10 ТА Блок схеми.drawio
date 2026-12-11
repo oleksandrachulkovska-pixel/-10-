@@ -1,0 +1,72 @@
+<mxfile host="Electron">
+  <diagram name="Блок-схема" id="zak7Rc3wd6E6rEN8eG85">
+    <mxGraphModel dx="1241" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Початок" vertex="1">
+          <mxGeometry height="50" width="200" x="314" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-2" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=0;arcSize=12;size=0.15;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Вхід масиву A довжини n" vertex="1">
+          <mxGeometry height="60" width="280" x="274" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Ініціалізація лічильника / індексу" vertex="1">
+          <mxGeometry height="60" width="300" x="264" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-4" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Цикл по елементах масиву&#xa;(умова активна?)" vertex="1">
+          <mxGeometry height="110" width="280" x="274" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Перевірка умови пошуку/порівняння&#xa;та оновлення стану (max / індекс / лічильник)" vertex="1">
+          <mxGeometry height="70" width="360" x="234" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Завершення циклу" vertex="1">
+          <mxGeometry height="55" width="260" x="284" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-7" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=0;arcSize=12;size=0.15;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Повернення результату та метрик&#xa;складності (операції / час)" vertex="1">
+          <mxGeometry height="65" width="340" x="244" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-8" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=14;" value="Кінець" vertex="1">
+          <mxGeometry height="50" width="200" x="314" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-9" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-10" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-11" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-12" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=13;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-5" value="Так">
+          <mxGeometry relative="1" x="-0.1" y="18" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-13" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=12;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-4" value="Наступний крок">
+          <mxGeometry relative="1" x="0.05" y="-42" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="160" y="525" />
+              <mxPoint x="160" y="385" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-14" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=13;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-6" value="Ні">
+          <mxGeometry relative="1" x="-0.75" y="14" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="650" y="385" />
+              <mxPoint x="650" y="638" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-15" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0M4-nVw-rsZlp2DlT2bd-16" edge="1" parent="1" source="0M4-nVw-rsZlp2DlT2bd-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=classic;endFill=1;" target="0M4-nVw-rsZlp2DlT2bd-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
